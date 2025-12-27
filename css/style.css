@@ -35,7 +35,7 @@ header img{
 
 
 h1{
-    font-size: 64px;
+    font-size: 80px;
     font-family: "Unbounded", sans-serif; /* Segunda opção de fonte, caso a fonte Unbounded quebre esta sans-serif será usada. */ 
     text-align: center;
     margin-top: 60px
